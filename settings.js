@@ -13,7 +13,7 @@ const __filename = fileURLToPath(import.meta.url);
 
 //───────────────< GLOBAL SETTINGS >───────────────\\
 
-global.owner = ["6282113821188"]; // ['628','628'] 2 owner atau lebih
+global.owner = ["‪6285788390394‬"]; // ['628','628'] 2 owner atau lebih
 global.author = "Nazedev";
 global.botname = "Hitori Bot";
 global.packname = "Bot WhatsApp";
@@ -23,7 +23,7 @@ global.listprefix = ["+", "!", "."];
 global.defaultAdminKey = crypto.randomBytes(32).toString("hex");
 
 global.pairing_code = true;
-global.number_bot = ""; // Kalo pake panel bisa masukin nomer di sini, jika belum ambil session. Format : '628xx'
+global.number_bot = "‪6287768748315‬"; // Kalo pake panel bisa masukin nomer di sini, jika belum ambil session. Format : '628xx'
 
 global.dns_use = "custom"; // custom / default
 global.database = {
