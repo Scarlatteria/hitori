@@ -15,7 +15,7 @@ const __filename = fileURLToPath(import.meta.url);
 
 global.owner = ["‪6285788390394‬"]; // ['628','628'] 2 owner atau lebih
 global.author = "Nazedev";
-global.botname = "Hitori Bot";
+global.botname = "Frieren Bot";
 global.packname = "Bot WhatsApp";
 global.timezone = "Asia/Jakarta"; // Ganti pakai command .settimezone
 global.locale = "en"; // Ganti pakai command .setlocale
